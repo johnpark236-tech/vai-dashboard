@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10 07:22 KST",
+ "generatedAt": "2026-12-10 09:17 KST",
  "config": {
   "budget": 3000000,
   "targetPct": 40,
@@ -3294,7 +3294,7 @@
      "status": "익절",
      "exitDate": "2025-04-28",
      "exit": 9320.0,
-     "last": 4340.0,
+     "last": 4325.0,
      "lastDate": "2026-12-09",
      "value": 4613400,
      "pnl": 1613700,
